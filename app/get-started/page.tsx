@@ -356,14 +356,16 @@ export default function GetStarted() {
                 Welcome {formData.firstName}! Your account is ready to go. Let&apos;s set up your first facility.
               </p>
               <button className="px-8 py-2.5 bg-gradient-to-r from-emerald-500 to-cyan-500 hover:from-emerald-600 hover:to-cyan-600 text-white font-semibold rounded-lg transition-all inline-block">
-                Start Setup Wizard →
+                <Link href="/dashboard" className="font-semibold text-white hover:underline">
+                Go to dashboard →
+                </Link>
               </button>
-              <p className="text-sm text-slate-600 dark:text-slate-400 mt-6">
+              {/* <p className="text-sm text-slate-600 dark:text-slate-400 mt-6">
                 Or{' '}
                 <Link href="/dashboard" className="font-semibold text-emerald-600 dark:text-emerald-400 hover:underline">
                   go to dashboard
                 </Link>
-              </p>
+              </p> */}
             </div>
           )}
         </div>

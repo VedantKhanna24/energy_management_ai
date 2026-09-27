@@ -27,7 +27,7 @@ export default function Home() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/energy-predictor" className="btn-primary inline-block">Start Predicting →</Link>
-              <button className="btn-secondary">Watch Demo</button>
+              {/* <button className="btn-secondary">Watch Demo</button> */}
             </div>
           </div>
 
