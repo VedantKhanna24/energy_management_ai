@@ -2,9 +2,11 @@
 
 import { useState } from 'react'
 import Link from 'next/link'
+import { useRouter } from 'next/navigation'
 import { Eye, EyeOff, Mail, Lock } from 'lucide-react'
 
 export default function SignIn() {
+  const router = useRouter()
   const [showPassword, setShowPassword] = useState(false)
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
@@ -15,7 +17,7 @@ export default function SignIn() {
     setIsLoading(true)
     setTimeout(() => {
       setIsLoading(false)
-      console.log('Sign in:', { email, password })
+      router.push('/dashboard')
     }, 1000)
   }
 

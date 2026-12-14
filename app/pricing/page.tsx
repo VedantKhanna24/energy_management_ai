@@ -10,8 +10,8 @@ export default function Pricing() {
   const [isAnnual, setIsAnnual] = useState(false)
 
   const prices = {
-    monthly: { starter: 299, professional: 799 },
-    annual: { starter: 287, professional: 767 },
+    monthly: { starter: 100, professional: 300 },
+    annual: { starter: 500, professional: 900 },
   }
 
   const displayPrices = isAnnual ? prices.annual : prices.monthly
@@ -67,7 +67,7 @@ export default function Pricing() {
       {/* Pricing Cards */}
       <section className="py-20 px-6">
         <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
             <PricingCard
               name="Starter"
               price={displayPrices.starter}
@@ -99,7 +99,7 @@ export default function Pricing() {
               ctaText="Start 30-Day Free Trial"
               billing={isAnnual ? 'year' : 'month'}
             />
-            <PricingCard
+            {/* <PricingCard
               name="Enterprise"
               price={0}
               description="Custom solutions for large organizations"
@@ -113,7 +113,7 @@ export default function Pricing() {
                 'Dedicated account manager',
               ]}
               ctaText="Contact Sales"
-            />
+            /> */}
           </div>
 
           {/* Feature Comparison */}

@@ -198,7 +198,7 @@ export default function Home() {
           <p className="text-lg text-slate-600 dark:text-slate-400 mb-8">
             Join hundreds of companies reducing costs and emissions with AI-powered insights.
           </p>
-          <button className="btn-primary inline-block text-lg">Start Free Trial →</button>
+          <Link href="/pricing" className="btn-primary inline-block text-lg">See Pricing →</Link>
           <p className="text-sm text-slate-600 dark:text-slate-400 mt-4">No credit card required • 30-day free trial • Cancel anytime</p>
         </div>
       </section>

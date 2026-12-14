@@ -74,8 +74,8 @@ export function PricingCard({ name, price, description, features, highlighted = 
     <div
       className={`rounded-2xl p-8 border transition-all ${
         highlighted
-          ? 'glass-card border-emerald-500/50 shadow-xl scale-105'
-          : 'glass border-white/20 dark:border-slate-700/30'
+          ? 'glass-card border-emerald-500/50 shadow-xl'
+          : 'glass-card border-white/20 dark:border-slate-700/30'
       }`}
     >
       {highlighted && (
